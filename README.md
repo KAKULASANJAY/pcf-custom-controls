@@ -1,12 +1,18 @@
-# React + Vite
+# Smart Email Lookup App (Power Platform)
+A Model-Driven Power App integrated with Dataverse that fetches and displays user emails dynamically.
+If multiple emails exist, a React-based PCF control allows users to select one and save it to Dataverse.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Tech Stack
+- Power Apps (Model-Driven)
+- Dataverse
+- Power Fx
+- React (for PCF control)
+- Power Automate
 
-Currently, two official plugins are available:
+## Features
+- Dynamic email lookup and validation
+- React-based UI component for multiple email selection
+- Automated data saving with Power Automate
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Screenshots
+![App Screenshot](https://drive.google.com/file/d/1Z2HpHgTyyNTGlNn5NJ9XkY9fFv2BVejO/view?usp=sharing)
